@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PanelHandingSystem/PanelHandingSystem.csproj" Id="dd9118ab-e47e-45f3-b17d-c5403c891b8c" />
+  <Project Path="Setup1/Setup1.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
