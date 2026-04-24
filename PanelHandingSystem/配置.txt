@@ -1,2 +1,4 @@
 {"BarCodeIPAddr1":"192.168.3.1","BarCodeIPPort1":2001,"PLCIPAddr":"10.102.17.243","PLCIPPort":502,
 "PLCRegisterStartAddr":"7100","PeiDuWidth":100,"TotalHeight":1000,"TotalWidth":3550}
+
+在第四行添加了东西 ！
